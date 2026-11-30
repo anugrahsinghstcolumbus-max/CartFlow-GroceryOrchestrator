@@ -1,0 +1,5 @@
+services:
+  app:
+    build: ./web
+    ports:
+      - "3000:80"
